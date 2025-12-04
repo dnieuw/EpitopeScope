@@ -78,6 +78,7 @@ Generate this format from from [Nextclade](https://clades.nextstrain.org/). Be s
 - **Nextclade**: [SARS-CoV-2 Genomic Clade Assignment](https://clades.nextstrain.org/)
 - **MixMHCpred 3.0**: [GitHub Repository](https://github.com/GfellerLab/MixMHCpred)
 - **MixMHCpred 3.0 (python implementation)**: [GitHub Repository](https://github.com/dnieuw/MixMHCpred)
+- **Allele frequency data**: [Allele Frequency Net Database](allelefrequencies.net)
 
 ## 📄 License
 
