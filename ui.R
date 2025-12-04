@@ -1,0 +1,27 @@
+dashboardPage(
+  dashboardHeader(title = "EpitopeScope"),
+  dashboardSidebar(
+    sidebarMenu(
+      sidebarMenuOutput("menu")
+    )
+  ),
+  dashboardBody(
+    tabItems(
+      tabItem("welcome_tab",
+              welcome_UI("welcome")
+      ),
+      tabItem("assay_tab", 
+              assay_table_UI("table1")
+      ),
+      tabItem("nextclade_tab", 
+              mutations_table_UI("table2")
+      ),
+      tabItem("peptide_tab", 
+              predictions_table_UI("table3")
+      ),
+      tabItem("umap_tab",
+              UMAP_plot_UI("plot1")
+      )
+    )
+  )
+)

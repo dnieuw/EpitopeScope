@@ -19,3 +19,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+NOTICE: This software uses MixMHCpred as an external dependency.
+MixMHCpred is licensed by the Ludwig Institute for Cancer Research for
+academic non-commercial research purposes only. Users must comply with
+MixMHCpred’s license terms: https://github.com/GfellerLab/MixMHCpred
